@@ -1,0 +1,11 @@
+data/
+*.pt
+*.pth
+*.zip
+*.ckpt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
